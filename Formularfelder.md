@@ -67,7 +67,7 @@
 
 **Grundpreis(€)** | Long
 
-**Preis abzgl. Rabatt(€) | Long
+**Preis abzgl. Rabatt(€)** | Long
 
 
 ***
